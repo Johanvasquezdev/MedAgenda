@@ -13,7 +13,7 @@ import { PacienteService } from "@/services/paciente.service";
 import { toast } from "sonner";
 import {
   AlertTriangle,
-  ArrowRight,
+  ChevronRight,
   Building2,
   Calendar,
   CheckCircle2,
@@ -539,7 +539,7 @@ export default function RegistroPage() {
                         onClick={handleNextStep}
                         className="mt-6 flex min-h-11 w-full items-center justify-center gap-2 rounded-xl bg-primary py-3 font-semibold text-primary-foreground transition hover:brightness-110"
                       >
-                        Continuar <ArrowRight className="w-4 h-4" />
+                        Continuar <ChevronRight className="w-4 h-4" aria-hidden="true" />
                       </button>
                     </>
                   ) : (

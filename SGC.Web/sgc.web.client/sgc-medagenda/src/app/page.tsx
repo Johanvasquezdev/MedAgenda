@@ -3,7 +3,6 @@
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import {
-  ArrowRight,
   BellRing,
   Building2,
   CalendarDays,
@@ -94,7 +93,7 @@ export default function HomePage() {
               Iniciar sesión
             </Link>
             <Link href="/registro" className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-primary px-4 text-sm font-semibold text-primary-foreground shadow-sm transition hover:brightness-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring">
-              Crear cuenta <ArrowRight className="size-4" aria-hidden="true" />
+              Crear cuenta <ChevronRight className="size-4" aria-hidden="true" />
             </Link>
           </nav>
         </div>
@@ -113,7 +112,7 @@ export default function HomePage() {
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link href="/registro" className="inline-flex min-h-12 items-center gap-2 rounded-xl bg-[#37bd87] px-5 text-sm font-semibold text-[#062419] shadow-[0_8px_24px_-12px_rgba(55,189,135,0.7)] transition hover:bg-[#5ad29f] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
-                Agenda tu primera cita <ArrowRight className="size-4" aria-hidden="true" />
+                Agenda tu primera cita <ChevronRight className="size-4" aria-hidden="true" />
               </Link>
               <Link href="/login" className="inline-flex min-h-12 items-center rounded-xl border border-white/25 px-5 text-sm font-semibold text-white transition hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
                 Ya tengo cuenta

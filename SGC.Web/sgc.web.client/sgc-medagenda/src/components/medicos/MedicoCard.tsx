@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import { ArrowRight } from "lucide-react";
+import { ChevronRight } from "lucide-react";
 import Image from "next/image";
 import { MedicoDTO } from "@/types/medico.types";
 
@@ -49,7 +49,7 @@ export function MedicoCard({ medico, onAgendarClick }: MedicoCardProps) {
         onClick={() => onAgendarClick(medico)}
         className="mt-5 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl bg-primary px-4 text-sm font-semibold text-primary-foreground transition hover:brightness-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
       >
-        Agendar cita <ArrowRight className="size-4" aria-hidden="true" />
+        Agendar cita <ChevronRight className="size-4" aria-hidden="true" />
       </button>
     </article>
   );

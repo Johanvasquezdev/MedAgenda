@@ -8,7 +8,7 @@ import { useRouter } from "next/navigation";
 import anime from "animejs";
 import {
   AlertTriangle,
-  ArrowRight,
+  ChevronRight,
   Bell,
   MessageSquareText,
   Calendar,
@@ -306,7 +306,7 @@ export default function LoginPage() {
                   </>
                 ) : (
                   <>
-                    Iniciar Sesion <ArrowRight className="w-4 h-4 ml-1" />
+                    Iniciar Sesion <ChevronRight className="w-4 h-4 ml-1" aria-hidden="true" />
                   </>
                 )}
               </button>

@@ -5,7 +5,7 @@ import { useState, useEffect, useRef, Suspense } from "react";
 import Link from "next/link";
 import { useSearchParams, useRouter } from "next/navigation";
 import anime from "animejs";
-import { Lock, Eye, EyeOff, ArrowRight, ArrowLeft, CheckCircle, AlertTriangle } from "lucide-react";
+import { Lock, Eye, EyeOff, ChevronRight, ChevronLeft, CheckCircle, AlertTriangle } from "lucide-react";
 import axios from "axios";
 
 const API = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:5189";
@@ -84,7 +84,7 @@ function ResetPasswordForm() {
           <h2 className="text-2xl font-bold text-foreground mb-2">Contraseña actualizada</h2>
           <p className="text-muted-foreground text-sm mb-4">Tu contraseña fue restablecida correctamente. Serás redirigido al login en unos segundos.</p>
           <Link href="/login" className="inline-flex items-center gap-2 text-sm text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">
-            <ArrowLeft className="w-4 h-4" /> Ir al inicio de sesión
+            <ChevronLeft className="w-4 h-4" aria-hidden="true" /> Ir al inicio de sesión
           </Link>
         </div>
       ) : (
@@ -150,14 +150,14 @@ function ResetPasswordForm() {
               {loading ? (
                 <><span className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin" />Guardando...</>
               ) : (
-                <>Cambiar contraseña <ArrowRight className="w-4 h-4 ml-1" /></>
+                <>Cambiar contraseña <ChevronRight className="w-4 h-4 ml-1" aria-hidden="true" /></>
               )}
             </button>
           </form>
 
           <div className="mt-6 pt-6 border-t border-border text-center">
             <Link href="/login" className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground transition-colors">
-              <ArrowLeft className="w-4 h-4" /> Volver al inicio de sesión
+              <ChevronLeft className="w-4 h-4" aria-hidden="true" /> Volver al inicio de sesión
             </Link>
           </div>
         </>

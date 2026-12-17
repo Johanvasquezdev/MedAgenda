@@ -6,7 +6,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import axios from "axios";
 import anime from "animejs";
-import { AlertTriangle, ArrowLeft, ArrowRight, CheckCircle, Home, Mail } from "lucide-react";
+import { AlertTriangle, ChevronLeft, ChevronRight, CheckCircle, Home, Mail } from "lucide-react";
 const API =
   process.env.NEXT_PUBLIC_API_BASE_URL?.trim() ||
   process.env.NEXT_PUBLIC_API_URL?.trim() ||
@@ -98,7 +98,7 @@ export default function ForgotPasswordPage() {
                     <Home className="w-4 h-4" /> Ir a la landing
                   </Link>
                   <Link href="/login" className="inline-flex items-center gap-2 text-sm text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">
-                    <ArrowLeft className="w-4 h-4" /> Volver al inicio de sesion
+                    <ChevronLeft className="w-4 h-4" aria-hidden="true" /> Volver al inicio de sesion
                   </Link>
                 </div>
               </div>
@@ -149,7 +149,7 @@ export default function ForgotPasswordPage() {
                       </>
                     ) : (
                       <>
-                        Enviar enlace <ArrowRight className="w-4 h-4 ml-1" />
+                        Enviar enlace <ChevronRight className="w-4 h-4 ml-1" aria-hidden="true" />
                       </>
                     )}
                   </button>
@@ -161,7 +161,7 @@ export default function ForgotPasswordPage() {
                       <Home className="w-4 h-4" /> Ir al inicio
                     </Link>
                     <Link href="/login" className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground transition-colors">
-                      <ArrowLeft className="w-4 h-4" /> Volver al inicio de sesion
+                      <ChevronLeft className="w-4 h-4" aria-hidden="true" /> Volver al inicio de sesion
                     </Link>
                   </div>
                 </div>

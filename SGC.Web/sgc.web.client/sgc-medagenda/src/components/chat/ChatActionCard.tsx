@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, LucideIcon } from "lucide-react";
+import { ChevronRight, LucideIcon } from "lucide-react";
 
 interface ChatActionCardProps {
   icon: LucideIcon;
@@ -24,7 +24,7 @@ export function ChatActionCard({ icon: Icon, title, description, onClick }: Chat
         <span className="block truncate text-sm font-semibold text-foreground">{title}</span>
         <span className="mt-1 block text-sm leading-5 text-muted-foreground">{description}</span>
       </span>
-      <ArrowRight className="size-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-1" aria-hidden="true" />
+      <ChevronRight className="size-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-1" aria-hidden="true" />
     </button>
   );
 }

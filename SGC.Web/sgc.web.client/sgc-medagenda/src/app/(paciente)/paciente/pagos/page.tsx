@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { CreditCard, Search, Eye, Download, ArrowDownCircle } from "lucide-react";
+import { CreditCard, Search, Eye, Download, HandCoins } from "lucide-react";
 import dayjs from "dayjs";
 import { toast } from "sonner";
 import Link from "next/link";
@@ -219,7 +219,7 @@ export default function PagosPage() {
                             className="w-9 h-9 rounded-xl bg-rose-500/10 hover:bg-rose-500/20 flex items-center justify-center text-rose-600 dark:text-rose-400 transition-all border border-rose-500/20"
                             title="Reembolsar"
                           >
-                            <ArrowDownCircle className="w-4 h-4" />
+                            <HandCoins className="w-4 h-4" aria-hidden="true" />
                           </button>
                         )}
                       </div>

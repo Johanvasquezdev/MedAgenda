@@ -6,7 +6,6 @@ import {
   Stethoscope,
   ClipboardList,
   Building2,
-  ArrowUpRight,
   ShieldAlert,
   CalendarDays,
   UserCog,
@@ -71,7 +70,7 @@ export default function AdminDashboard() {
           </div>
 
           <Link href="/admin/citas" className="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-xl bg-primary px-4 text-sm font-semibold text-primary-foreground transition hover:brightness-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring">
-            Revisar agenda <ArrowUpRight className="size-4" aria-hidden="true" />
+            Revisar agenda <ChevronRight className="size-4" aria-hidden="true" />
           </Link>
         </div>
       </header>
@@ -125,7 +124,7 @@ export default function AdminDashboard() {
                 <p className="font-semibold text-foreground">Gestion de usuarios</p>
                 <p className="mt-1 text-sm text-muted-foreground mb-4 flex-1">Pacientes, administradores y roles</p>
                 <div className="flex items-center gap-1 text-sm font-medium text-emerald-600 dark:text-emerald-300">
-                  Abrir modulo <ChevronRight className="h-4 w-4" />
+                  Abrir modulo <ChevronRight className="h-4 w-4" aria-hidden="true" />
                 </div>
               </Link>
             </AnimatedCard>
@@ -141,7 +140,7 @@ export default function AdminDashboard() {
                 <p className="font-semibold text-foreground">Auditoria y seguridad</p>
                 <p className="mt-1 text-sm text-muted-foreground mb-4 flex-1">Trazabilidad completa del sistema</p>
                 <div className="flex items-center gap-1 text-sm font-medium text-rose-600 dark:text-rose-300">
-                  Revisar eventos <ChevronRight className="h-4 w-4" />
+                  Revisar eventos <ChevronRight className="h-4 w-4" aria-hidden="true" />
                 </div>
               </Link>
             </AnimatedCard>
@@ -157,7 +156,7 @@ export default function AdminDashboard() {
                 <p className="font-semibold text-foreground">Agenda global</p>
                 <p className="mt-1 text-sm text-muted-foreground mb-4 flex-1">Control de citas, estados y turnos</p>
                 <div className="flex items-center gap-1 text-sm font-medium text-emerald-600 dark:text-emerald-300">
-                  Ver calendario <ChevronRight className="h-4 w-4" />
+                  Ver calendario <ChevronRight className="h-4 w-4" aria-hidden="true" />
                 </div>
               </Link>
             </AnimatedCard>
@@ -173,7 +172,7 @@ export default function AdminDashboard() {
                 <p className="font-semibold text-foreground">Directorio medico</p>
                 <p className="mt-1 text-sm text-muted-foreground mb-4 flex-1">Gestion de medicos y especialidades</p>
                 <div className="flex items-center gap-1 text-sm font-medium text-cyan-600 dark:text-cyan-300">
-                  Gestionar perfiles <ChevronRight className="h-4 w-4" />
+                  Gestionar perfiles <ChevronRight className="h-4 w-4" aria-hidden="true" />
                 </div>
               </Link>
             </AnimatedCard>
